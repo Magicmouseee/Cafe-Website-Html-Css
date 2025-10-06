@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Rezervasyon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header">
+    <nav class="navbar">
+    <div class="logo"><img src="img/CafeLogo.jpg" alt=""></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Anasayfa</a></li>
+      <li><a href="hakkimizda.html">Hakkımızda</a></li>
+      <li><a href="etkinlikler.html">Etkinlikler</a></li>
+      <li><a href="rezervasyon.html">Rezervasyon</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      ☰
+    </div>
+  </nav>
+  </div>
+
+  <main>
+    <div class="about">
+        <div class="about2">
+          <h1>Rezervasyon Yap</h1>
+
+          <form action="rezervasyon-gonder.php" method="POST">
+  <label for="name">Ad Soyad:</label><br>
+  <input type="text" id="name" name="name" required><br><br>
+
+  <label for="email">E-posta:</label><br>
+  <input type="email" id="email" name="email" required><br><br>
+
+  <label for="date">Tarih:</label><br>
+  <input type="date" id="date" name="date" required><br><br>
+
+  <label for="time">Saat:</label><br>
+  <input type="time" id="time" name="time" required><br><br>
+
+  <label for="people">Kişi Sayısı:</label><br>
+  <input type="number" id="people" name="people" min="1" max="20" required><br><br>
+
+  <label for="message">Notunuz (isteğe bağlı):</label><br>
+  <textarea id="message" name="message" rows="4" cols="40"></textarea><br><br>
+
+  <input type="submit" value="Rezervasyon Yap">
+</form>
+          
+<img src="img/coffeebean.png" alt="" style="width: 300px;">
+        </div>
+        
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Coffee Time</p>
+  </footer>
+</body>
+</html>

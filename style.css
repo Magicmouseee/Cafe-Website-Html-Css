@@ -1,0 +1,261 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+main {
+  padding: 20px;
+  text-align: center;
+}
+.maincoffee{
+    background-color: #fcfcfc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+}
+.maincoffee p{
+    color: rgb(90, 37, 2);
+    font-size: 120px;
+    font-weight: 900;
+    margin: 30px;
+}
+.maincoffee span{
+    color: rgb(255, 255, 255);
+    font-weight: 900;
+    font-size: 20px;
+}
+.maincoffee button{
+    background-color: rgb(102, 51, 10);
+    border-color:white;
+    border-radius: 3px;
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+    padding-right: 50px;
+    padding-left: 50px;
+    font-weight: 900;
+}
+.maincoffee2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;   
+    height: 100vh;  
+    z-index: 1;             
+    pointer-events: none;
+    opacity: 0;
+      animation: fadeInAnimation 1s ease-in forwards;
+}
+.maincoffee2 img{
+  height: 600px;
+}
+.maincoffee3{
+    margin-top: 260px;
+    z-index: 2;
+}
+.about{
+  background-color: #ffffff;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+.about2{
+  width: 50%;
+  opacity: 0;
+      animation: fadeInAnimation 1s ease-in forwards;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+.menu {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #fff8f0;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.menu h1 {
+  text-align: center;
+  color: #8b5e3c;
+  margin-bottom: 30px;
+}
+
+.menu h2 {
+  margin-top: 30px;
+  color: #6b3e26;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 5px;
+}
+
+.menu ul {
+  list-style: none;
+  padding: 0;
+}
+
+.menu ul li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  font-size: 18px;
+  border-bottom: 1px dotted #ccc;
+}
+
+.menu ul li span {
+  font-weight: bold;
+  color: #333;
+}
+.header{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar {
+  background-color: #33333300;
+  color: white;
+  padding: 1rem;
+  display: flex;
+  width: 700px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img{
+height: 70px;
+border-radius: 20px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links li a {
+  color: rgb(41, 41, 41);
+  text-decoration: none;
+  transition: color 0.3s ease;
+  font-weight: 900;
+}
+
+.nav-links li a:hover {
+  color: #ffcc00;
+}
+
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+.aboutcafe{
+  background-image: url(img/Cafe.jpg);
+  background-position: center;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+  flex-direction: column;
+}
+.aboutcafe2{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 60%;
+  text-align: center;
+}
+.section3{
+  background-color: rgb(219, 219, 219);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 100px;
+}
+
+.section {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      color: white;
+      text-align: center;
+      padding: 2rem;
+      background-size: cover;
+      background-position: center;
+      flex-direction: column;
+    }
+
+    .section-1 {
+      background-image: url('img/Cafe.jpg');
+    }
+
+
+    .section p {
+      max-width: 600px;
+      background-color: rgba(0, 0, 0, 0.5);
+      padding: 1rem;
+      border-radius: 8px;
+    }
+
+    /* Responsive tasarım */
+    @media (max-width: 768px) {
+      .section {
+        padding: 1rem;
+      }
+
+      .section p {
+        font-size: 1rem;
+      }
+    }
+
+/* Responsive için */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background-color: #333;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
+
+@keyframes fadeInAnimation {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
